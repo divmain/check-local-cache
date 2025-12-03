@@ -1,6 +1,6 @@
 {
   "name": "@divmain/check-local-cache",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Check npm local cache for packages that violate Socket security policies",
   "type": "module",
   "main": "dist/index.js",
