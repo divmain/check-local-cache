@@ -1,6 +1,6 @@
 import { join } from 'node:path';
 import cacache from 'cacache';
-import { parseNpmUrlPath, type PackagePurl } from './purl.ts';
+import { parseNpmUrlPath, type PackagePurl } from './purl.js';
 
 export interface CachedArtifact {
   purl: PackagePurl;

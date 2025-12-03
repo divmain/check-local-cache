@@ -1,8 +1,8 @@
 #!/usr/bin/env node
 
-import { getNpmCachePath } from './cache-paths.ts';
-import { getCachedNpmPackages } from './parse-cache.ts';
-import { checkPackages } from './api.ts';
+import { getNpmCachePath } from './cache-paths.js';
+import { getCachedNpmPackages } from './parse-cache.js';
+import { checkPackages } from './api.js';
 
 async function main() {
   console.log('Discovering npm cache path...');

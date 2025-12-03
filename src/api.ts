@@ -1,4 +1,4 @@
-import { createPurlString, type PackagePurl } from './purl.ts';
+import { createPurlString, type PackagePurl } from './purl.js';
 
 interface AlertInfo {
   action: string;
