@@ -1,0 +1,23 @@
+{
+  "name": "@divmain/check-local-cache",
+  "version": "1.0.0",
+  "description": "Check npm local cache for packages that violate Socket security policies",
+  "type": "module",
+  "main": "src/index.ts",
+  "bin": {
+    "check-local-cache": "src/index.ts"
+  },
+  "scripts": {
+    "start": "node --experimental-strip-types src/index.ts"
+  },
+  "dependencies": {
+    "cacache": "^20.0.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.7.0"
+  },
+  "engines": {
+    "node": ">=22.6.0"
+  }
+}
